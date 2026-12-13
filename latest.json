@@ -1,0 +1,23 @@
+{
+  "versionCode": 401,
+  "versionName": "0.22.49-poc",
+  "url": "https://github.com/C108FTC/Chaverim-radio-updates-test/releases/download/v0.22.49-poc/v0.22.49-poc-Chaverim-Radio.apk",
+  "sizeBytes": 110743526,
+  "sha256": "2150ddb52d6df228e3e668e31fd81783cb5c06bb8a3bcab08050b8c346666780",
+  "radios": [
+    "7a1bdb1a01ad",
+    "d8d61eced016",
+    "5d8699ac0097",
+    "2ce6ac5f2f6f",
+    "0ef511d9a3ab",
+    "afbc340d0a33",
+    "dc83fe0d19f3",
+    "9a44b7145746",
+    "fe3cf2418c0b",
+    "1a9c8923afe0",
+    "29f758f2c993",
+    "8ceb83f07845",
+    "72dc6c9100a7"
+  ],
+  "notes": "No changes to how the radio works. This update moves update checks and builds to the new C108FTC GitHub account."
+}
