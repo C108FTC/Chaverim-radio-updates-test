@@ -1,9 +1,9 @@
 {
-  "versionCode": 420,
-  "versionName": "0.22.53-poc",
-  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.53-poc-Chaverim-Radio.apk",
-  "sizeBytes": 71072687,
-  "sha256": "fbd8d5929e7c9e629216078cf3e8e1319ecbafc51857e2b66ef2d55d07b8fe3d",
+  "versionCode": 422,
+  "versionName": "0.22.54-poc",
+  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.54-poc-Chaverim-Radio.apk",
+  "sizeBytes": 85084539,
+  "sha256": "ade7d2ad97a1987d518d6b1a426117b93572b735fed4c761c7ff80537ab7108f",
   "radios": [],
-  "notes": "Faster and smaller: release build, ARM-only download, and push-to-talk starts before logging. No changes to how the radio works."
+  "notes": "Fixes connecting and push-to-talk problems in 0.22.53. Keeps the smaller download and faster push-to-talk start."
 }
