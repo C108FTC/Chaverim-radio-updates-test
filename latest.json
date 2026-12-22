@@ -1,9 +1,9 @@
 {
-  "versionCode": 422,
-  "versionName": "0.22.54-poc",
-  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.54-poc-Chaverim-Radio.apk",
-  "sizeBytes": 85084539,
-  "sha256": "ade7d2ad97a1987d518d6b1a426117b93572b735fed4c761c7ff80537ab7108f",
+  "versionCode": 423,
+  "versionName": "0.22.55-poc",
+  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.55-poc-Chaverim-Radio.apk",
+  "sizeBytes": 85085067,
+  "sha256": "1bb8870770e5a0d264c2c8401cd88b270cc935c58ead55c48b3ed22509da3646",
   "radios": [],
-  "notes": "Fixes connecting and push-to-talk problems in 0.22.53. Keeps the smaller download and faster push-to-talk start."
+  "notes": "Tone one user now shows in the menu of every channel."
 }
