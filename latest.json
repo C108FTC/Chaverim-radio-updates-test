@@ -1,9 +1,9 @@
 {
-  "versionCode": 434,
-  "versionName": "0.22.61-poc",
-  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.61-poc-Chaverim-Radio.apk",
-  "sizeBytes": 85125099,
-  "sha256": "6f5ad43b9899841214d65109f5e4169c80c52fe983c244666542beb011ad7004",
+  "versionCode": 436,
+  "versionName": "0.22.62-poc",
+  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.62-poc-Chaverim-Radio.apk",
+  "sizeBytes": 85130255,
+  "sha256": "c275dcbbf24277f79b57428411a1932ea5cbae949061349383e89dac4c2d8375",
   "radios": [],
-  "notes": "The app opens on 01 - Regular Calls. To change it: menu, Landing channel. Passwords show while you type them."
+  "notes": "Dispatch Bot, WH Bot and Urgent/Calls are listen only. Dispatcher Mode shows in the menu as soon as the role arrives."
 }
