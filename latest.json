@@ -4,8 +4,6 @@
   "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.65-poc-Chaverim-Radio.apk",
   "sizeBytes": 85137699,
   "sha256": "bec11bcad58dfcd0d8759471cb06b670a4338b53fb8d402b614bb1c22022ca94",
-  "radios": [
-    "afbc340d0a33"
-  ],
-  "notes": "Pairing works better on weak mobile data."
+  "radios": [],
+  "notes": "Dispatch Bot, WH Bot and Urgent/Calls are listen only. Pairing starts after you sign in to Zello and works better on weak mobile data."
 }
