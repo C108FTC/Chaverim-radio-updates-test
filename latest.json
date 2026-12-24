@@ -1,11 +1,11 @@
 {
-  "versionCode": 439,
-  "versionName": "0.22.64-poc",
-  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.64-poc-Chaverim-Radio.apk",
-  "sizeBytes": 85137187,
-  "sha256": "0e448a90f655d382e403c312b18551e7ced7c6ea680eeb2a845286bcfafb0ad0",
+  "versionCode": 440,
+  "versionName": "0.22.65-poc",
+  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.65-poc-Chaverim-Radio.apk",
+  "sizeBytes": 85137699,
+  "sha256": "bec11bcad58dfcd0d8759471cb06b670a4338b53fb8d402b614bb1c22022ca94",
   "radios": [
     "afbc340d0a33"
   ],
-  "notes": "Pairing uses a plain web connection and shows the reason if it fails."
+  "notes": "Pairing works better on weak mobile data."
 }
