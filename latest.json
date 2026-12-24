@@ -1,11 +1,11 @@
 {
-  "versionCode": 438,
-  "versionName": "0.22.63-poc",
-  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.63-poc-Chaverim-Radio.apk",
-  "sizeBytes": 85131171,
-  "sha256": "aad42fc51f2fbeb19225daddd8914d3188f2c4908b5269b5ac55e999c886a0d1",
+  "versionCode": 439,
+  "versionName": "0.22.64-poc",
+  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.64-poc-Chaverim-Radio.apk",
+  "sizeBytes": 85137187,
+  "sha256": "0e448a90f655d382e403c312b18551e7ced7c6ea680eeb2a845286bcfafb0ad0",
   "radios": [
     "afbc340d0a33"
   ],
-  "notes": "Pairing waits until you are signed in to Zello, and tries again sooner if it fails."
+  "notes": "Pairing uses a plain web connection and shows the reason if it fails."
 }
