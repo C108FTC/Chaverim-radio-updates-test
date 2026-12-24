@@ -1,9 +1,9 @@
 {
-  "versionCode": 424,
-  "versionName": "0.22.56-poc",
-  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.56-poc-Chaverim-Radio.apk",
-  "sizeBytes": 85086475,
-  "sha256": "737e24e0ef87d3790f90ccc7b3bd9f9526e79fe8b11a2de8939c6c8366959900",
+  "versionCode": 434,
+  "versionName": "0.22.61-poc",
+  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.61-poc-Chaverim-Radio.apk",
+  "sizeBytes": 85125099,
+  "sha256": "6f5ad43b9899841214d65109f5e4169c80c52fe983c244666542beb011ad7004",
   "radios": [],
-  "notes": "Login screen: arrow keys move between the boxes, and it scrolls to Connect."
+  "notes": "The app opens on 01 - Regular Calls. To change it: menu, Landing channel. Passwords show while you type them."
 }
