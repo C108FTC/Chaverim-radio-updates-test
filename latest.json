@@ -1,9 +1,11 @@
 {
-  "versionCode": 440,
-  "versionName": "0.22.65-poc",
-  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.65-poc-Chaverim-Radio.apk",
-  "sizeBytes": 85137699,
-  "sha256": "bec11bcad58dfcd0d8759471cb06b670a4338b53fb8d402b614bb1c22022ca94",
-  "radios": [],
-  "notes": "Dispatch Bot, WH Bot and Urgent/Calls are listen only. Pairing starts after you sign in to Zello and works better on weak mobile data."
+  "versionCode": 444,
+  "versionName": "0.22.67-poc",
+  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.67-poc-Chaverim-Radio.apk",
+  "sizeBytes": 85141323,
+  "sha256": "70dc703abf06d680909e2aa98dac0b082ba9db0a346a5e9799539e2b3cb03dcd",
+  "radios": [
+    "afbc340d0a33"
+  ],
+  "notes": "New channel list for responders. Channels come back on when you turn the knob back to them."
 }
