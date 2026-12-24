@@ -4,8 +4,6 @@
   "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.67-poc-Chaverim-Radio.apk",
   "sizeBytes": 85141323,
   "sha256": "70dc703abf06d680909e2aa98dac0b082ba9db0a346a5e9799539e2b3cb03dcd",
-  "radios": [
-    "afbc340d0a33"
-  ],
+  "radios": [],
   "notes": "New channel list for responders. Channels come back on when you turn the knob back to them."
 }
