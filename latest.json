@@ -1,9 +1,11 @@
 {
-  "versionCode": 436,
-  "versionName": "0.22.62-poc",
-  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.62-poc-Chaverim-Radio.apk",
-  "sizeBytes": 85130255,
-  "sha256": "c275dcbbf24277f79b57428411a1932ea5cbae949061349383e89dac4c2d8375",
-  "radios": [],
-  "notes": "Dispatch Bot, WH Bot and Urgent/Calls are listen only. Dispatcher Mode shows in the menu as soon as the role arrives."
+  "versionCode": 438,
+  "versionName": "0.22.63-poc",
+  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.63-poc-Chaverim-Radio.apk",
+  "sizeBytes": 85131171,
+  "sha256": "aad42fc51f2fbeb19225daddd8914d3188f2c4908b5269b5ac55e999c886a0d1",
+  "radios": [
+    "afbc340d0a33"
+  ],
+  "notes": "Pairing waits until you are signed in to Zello, and tries again sooner if it fails."
 }
