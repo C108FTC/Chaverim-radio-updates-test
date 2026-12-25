@@ -1,9 +1,9 @@
 {
-  "versionCode": 444,
-  "versionName": "0.22.67-poc",
-  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.67-poc-Chaverim-Radio.apk",
-  "sizeBytes": 85141323,
-  "sha256": "70dc703abf06d680909e2aa98dac0b082ba9db0a346a5e9799539e2b3cb03dcd",
+  "versionCode": 454,
+  "versionName": "0.22.74-poc",
+  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.74-poc-Chaverim-Radio.apk",
+  "sizeBytes": 85166727,
+  "sha256": "d5e34f3edf051b45cf43cdbe97398c8bd49b8b07f7625511b329acfcb31752d6",
   "radios": [],
-  "notes": "New channel list for responders. Channels come back on when you turn the knob back to them."
+  "notes": "New channel rules for each role. Dispatcher Mode is gone. Channels you switch on or off stay that way until you switch them back. Channels is now called Scan List."
 }
