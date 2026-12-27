@@ -1,9 +1,9 @@
 {
-  "versionCode": 454,
-  "versionName": "0.22.74-poc",
-  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.74-poc-Chaverim-Radio.apk",
-  "sizeBytes": 85166727,
-  "sha256": "d5e34f3edf051b45cf43cdbe97398c8bd49b8b07f7625511b329acfcb31752d6",
+  "versionCode": 459,
+  "versionName": "0.22.77-poc",
+  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.77-poc-Chaverim-Radio.apk",
+  "sizeBytes": 85215424,
+  "sha256": "521982f0ab8906eac06a94eaa7f696cbdddb47687126250fe568f0fc5602e324",
   "radios": [],
-  "notes": "New channel rules for each role. Dispatcher Mode is gone. Channels you switch on or off stay that way until you switch them back. Channels is now called Scan List."
+  "notes": "Tone one user: the list of names is easier to read on small screens. Now also runs on Inrico TM-7 Plus and TM-9 radios."
 }
