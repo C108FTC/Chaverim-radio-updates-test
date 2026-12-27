@@ -1,9 +1,9 @@
 {
-  "versionCode": 463,
-  "versionName": "0.22.81-poc",
-  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.81-poc-Chaverim-Radio.apk",
-  "sizeBytes": 85230100,
-  "sha256": "c41f0156f9ccaba2c7f3cdaab9fcd98e59a205a049c9f0cdfc2d4d0f87f9972e",
+  "versionCode": 464,
+  "versionName": "0.22.82-poc",
+  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.82-poc-Chaverim-Radio.apk",
+  "sizeBytes": 85234788,
+  "sha256": "882a57d94bddc49c3fb9e418ecb7dadbffcb18ead596f140aca9c6b036de86c7",
   "radios": [],
-  "notes": "Fixes and improvements."
+  "notes": "Phones show who is talking. Steadier sign-in box on the TM-7 Plus."
 }
