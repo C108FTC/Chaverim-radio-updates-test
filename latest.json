@@ -1,9 +1,9 @@
 {
-  "versionCode": 459,
-  "versionName": "0.22.77-poc",
-  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.77-poc-Chaverim-Radio.apk",
-  "sizeBytes": 85215424,
-  "sha256": "521982f0ab8906eac06a94eaa7f696cbdddb47687126250fe568f0fc5602e324",
+  "versionCode": 460,
+  "versionName": "0.22.78-poc",
+  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.78-poc-Chaverim-Radio.apk",
+  "sizeBytes": 85218316,
+  "sha256": "84a9de3c67835fd0b27dee2a7272fae7c873e66d603ef0525c6a210a35c215f4",
   "radios": [],
-  "notes": "Tone one user: the list of names is easier to read on small screens. Now also runs on Inrico TM-7 Plus and TM-9 radios."
+  "notes": "Inrico TM-9 and TM-7 Plus: hold P1 for the regular tone or SOS for the urgent tone (1.5 seconds). P2 and P3 change the channel. No change on other radios."
 }
