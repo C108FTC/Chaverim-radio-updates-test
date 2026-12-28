@@ -4,8 +4,6 @@
   "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.84-poc-Chaverim-Radio.apk",
   "sizeBytes": 85247596,
   "sha256": "29a3d2fd4e8c8a6e3c4cab3779f7775b889f971d819f431cb830b14ea05ff4e4",
-  "radios": [
-    "afbc340d0a33"
-  ],
+  "radios": [],
   "notes": "The S380 talk button is set on the admin website."
 }
