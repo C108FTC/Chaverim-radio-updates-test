@@ -1,9 +1,9 @@
 {
-  "versionCode": 471,
-  "versionName": "0.22.88-poc",
-  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.88-poc-Chaverim-Radio.apk",
-  "sizeBytes": 85236246,
-  "sha256": "6d0c234973a754f95670e7287f6b4434bb4b8f27c05a3a928f1b145903c951ee",
+  "versionCode": 472,
+  "versionName": "0.22.89-poc",
+  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.89-poc-Chaverim-Radio.apk",
+  "sizeBytes": 85244310,
+  "sha256": "c549935f5abc8ecec8e4089b4ced56a24aa3d5509918db14a3614994966e288d",
   "radios": [],
-  "notes": "KEYS CHANGED: 1 is now Urgent only, 2 is Available. In Urgent only, hold the talk button, wait for the beep, then talk."
+  "notes": "KEYS: 1 is Urgent only, 2 is Available. S380: your talk button (bottom or big) is set by your admin. In Urgent only, hold the talk button, wait for the beep, then talk."
 }
