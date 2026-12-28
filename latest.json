@@ -1,9 +1,9 @@
 {
-  "versionCode": 468,
-  "versionName": "0.22.86-poc",
-  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.86-poc-Chaverim-Radio.apk",
-  "sizeBytes": 85240456,
-  "sha256": "7279e182064b8e17fe18fbc11d22e4102fd089452923debabe76ce9c6efb566d",
+  "versionCode": 469,
+  "versionName": "0.22.87-poc",
+  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.87-poc-Chaverim-Radio.apk",
+  "sizeBytes": 85234526,
+  "sha256": "336e9705fed09292ee75e1c8477d95cb9c2f9b36fbdd38f33b11efe27283625a",
   "radios": [],
-  "notes": "Goes back to the previous version. On the S380, talk with the bottom button."
+  "notes": "No more chirp at the end of a message. On the S380, talk with the bottom button."
 }
