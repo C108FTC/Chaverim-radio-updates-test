@@ -1,9 +1,9 @@
 {
-  "versionCode": 469,
-  "versionName": "0.22.87-poc",
-  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.87-poc-Chaverim-Radio.apk",
-  "sizeBytes": 85234526,
-  "sha256": "336e9705fed09292ee75e1c8477d95cb9c2f9b36fbdd38f33b11efe27283625a",
+  "versionCode": 471,
+  "versionName": "0.22.88-poc",
+  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.88-poc-Chaverim-Radio.apk",
+  "sizeBytes": 85236246,
+  "sha256": "6d0c234973a754f95670e7287f6b4434bb4b8f27c05a3a928f1b145903c951ee",
   "radios": [],
-  "notes": "No more chirp at the end of a message. On the S380, talk with the bottom button."
+  "notes": "KEYS CHANGED: 1 is now Urgent only, 2 is Available. In Urgent only, hold the talk button, wait for the beep, then talk."
 }
