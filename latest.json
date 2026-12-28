@@ -1,9 +1,9 @@
 {
-  "versionCode": 466,
-  "versionName": "0.22.84-poc",
-  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.84-poc-Chaverim-Radio.apk",
-  "sizeBytes": 85247596,
-  "sha256": "29a3d2fd4e8c8a6e3c4cab3779f7775b889f971d819f431cb830b14ea05ff4e4",
+  "versionCode": 467,
+  "versionName": "0.22.85-poc",
+  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.85-poc-Chaverim-Radio.apk",
+  "sizeBytes": 85247692,
+  "sha256": "e449cca2e74bf6204f6042f9e3ba1b101b511ba934a2131ccb0fac55a4e5749f",
   "radios": [],
-  "notes": "The S380 talk button is set on the admin website."
+  "notes": "The chirp at the end of a message is quieter."
 }
