@@ -1,9 +1,9 @@
 {
-  "versionCode": 467,
-  "versionName": "0.22.85-poc",
-  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.85-poc-Chaverim-Radio.apk",
-  "sizeBytes": 85247692,
-  "sha256": "e449cca2e74bf6204f6042f9e3ba1b101b511ba934a2131ccb0fac55a4e5749f",
+  "versionCode": 465,
+  "versionName": "0.22.83-poc",
+  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.83-poc-Chaverim-Radio.apk",
+  "sizeBytes": 85240456,
+  "sha256": "efbedc3fa73950a8faffcfa19ef8b5ef282b10a8433f3017c94ded8b881fe56a",
   "radios": [],
-  "notes": "The chirp at the end of a message is quieter."
+  "notes": "Fixes and improvements."
 }
