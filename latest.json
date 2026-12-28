@@ -1,9 +1,9 @@
 {
-  "versionCode": 473,
-  "versionName": "0.22.90-poc",
-  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.90-poc-Chaverim-Radio.apk",
-  "sizeBytes": 85268058,
-  "sha256": "9f9cc38b509286c2ed8b38ab4dd28d31212829fb066ec030169a275df955a307",
+  "versionCode": 476,
+  "versionName": "0.22.93-poc",
+  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.93-poc-Chaverim-Radio.apk",
+  "sizeBytes": 85270866,
+  "sha256": "800ea65ca4c94d294e19fb1e026398c9ba068a10acf338ab4476c4f6cb880117",
   "radios": [],
-  "notes": "NEW: Replay last message opens the last 50 messages. Tap one to play or pause it. KEYS: 1 is Urgent only, 2 is Available. S380: your talk button (bottom or big) is set by your admin."
+  "notes": "NEW: Radios sign in to the Chaverim network only (5tchaverim.zellowork.com). Nothing else changes, and your login stays."
 }
