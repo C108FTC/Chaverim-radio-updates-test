@@ -1,9 +1,9 @@
 {
-  "versionCode": 472,
-  "versionName": "0.22.89-poc",
-  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.89-poc-Chaverim-Radio.apk",
-  "sizeBytes": 85244310,
-  "sha256": "c549935f5abc8ecec8e4089b4ced56a24aa3d5509918db14a3614994966e288d",
+  "versionCode": 473,
+  "versionName": "0.22.90-poc",
+  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.90-poc-Chaverim-Radio.apk",
+  "sizeBytes": 85268058,
+  "sha256": "9f9cc38b509286c2ed8b38ab4dd28d31212829fb066ec030169a275df955a307",
   "radios": [],
-  "notes": "KEYS: 1 is Urgent only, 2 is Available. S380: your talk button (bottom or big) is set by your admin. In Urgent only, hold the talk button, wait for the beep, then talk."
+  "notes": "NEW: Replay last message opens the last 50 messages. Tap one to play or pause it. KEYS: 1 is Urgent only, 2 is Available. S380: your talk button (bottom or big) is set by your admin."
 }
