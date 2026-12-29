@@ -1,9 +1,9 @@
 {
-  "versionCode": 477,
-  "versionName": "0.22.94-poc",
-  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.94-poc-Chaverim-Radio.apk",
-  "sizeBytes": 85277528,
-  "sha256": "c2315625e1cd40933989f4e6cfc118083da1b7a41dbe41b119dbad7b906b9720",
+  "versionCode": 479,
+  "versionName": "0.22.95-poc",
+  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.95-poc-Chaverim-Radio.apk",
+  "sizeBytes": 85291152,
+  "sha256": "88b4879ceb58ea8bc541f06f8064935b8576d59f42f89ef448d9b22f6733a893",
   "radios": [],
-  "notes": "NEW: A chirp at the end of a message, if you want it. It is off. Turn it on in Menu > Options. Radios sign in to the Chaverim network only (5tchaverim.zellowork.com)."
+  "notes": ""
 }
