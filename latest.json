@@ -1,9 +1,9 @@
 {
-  "versionCode": 479,
-  "versionName": "0.22.95-poc",
-  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.95-poc-Chaverim-Radio.apk",
-  "sizeBytes": 85291152,
-  "sha256": "88b4879ceb58ea8bc541f06f8064935b8576d59f42f89ef448d9b22f6733a893",
+  "versionCode": 480,
+  "versionName": "0.22.96-poc",
+  "url": "https://raw.githubusercontent.com/C108FTC/Chaverim-radio-updates-test/main/apk/v0.22.96-poc-Chaverim-Radio.apk",
+  "sizeBytes": 85291492,
+  "sha256": "0999468ae711477e61a814d658009cf9e178c7db2f373559fad3a97a664ba5ae",
   "radios": [],
   "notes": ""
 }
